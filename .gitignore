@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+dist/
+.test-dist/
+*.tsbuildinfo
+npm-debug.log*
+.DS_Store
+Thumbs.db

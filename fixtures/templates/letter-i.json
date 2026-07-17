@@ -1,0 +1,48 @@
+{
+  "id": "letter-i-v0",
+  "units": "mm",
+  "contours": [
+    {
+      "id": "outer",
+      "role": "outer",
+      "start": [
+        0,
+        0
+      ],
+      "segments": [
+        {
+          "type": "line",
+          "to": [
+            120,
+            0
+          ]
+        },
+        {
+          "type": "line",
+          "to": [
+            120,
+            300
+          ]
+        },
+        {
+          "type": "line",
+          "to": [
+            0,
+            300
+          ]
+        },
+        {
+          "type": "line",
+          "to": [
+            0,
+            0
+          ]
+        }
+      ],
+      "closed": true
+    }
+  ],
+  "metadata": {
+    "referenceOnly": true
+  }
+}

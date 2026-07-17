@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="480mm" viewBox="-20 -35 200 480" font-family="Arial, sans-serif">
+  <title>Letter I Phase 0 seam-line reference</title>
+  <text x="0" y="-22" font-size="5">Letter I reference outline — 300 × 120 mm</text>
+
+  <rect x="0" y="0" width="120" height="300" fill="none" stroke="black" stroke-width="0.5"/>
+
+  <g font-size="4.5">
+    <text x="0" y="326">SEAM LINE ONLY — draw the cut line 10 mm outward from every edge.</text>
+    <text x="0" y="342" font-weight="bold">PRINT AT 100% / ACTUAL SIZE. DISABLE FIT-TO-PAGE.</text>
+    <text x="0" y="349" font-weight="bold">Measure the calibration mark before using this pattern.</text>
+    <text x="0" y="356">Use sufficiently large paper, or verified poster tiling in your printer/application.</text>
+  </g>
+
+  <g aria-label="50 by 50 millimetre calibration reference">
+    <rect x="0" y="376" width="50" height="50" fill="none" stroke="black" stroke-width="0.1"/>
+    <text x="58" y="390" font-size="4.5">50 × 50 mm calibration</text>
+    <text x="58" y="398" font-size="4.5">Measure between the centerlines</text>
+    <text x="58" y="406" font-size="4.5">of opposite 0.1 mm rules:</text>
+    <text x="58" y="414" font-size="4.5">50 mm horizontally and vertically.</text>
+  </g>
+</svg>

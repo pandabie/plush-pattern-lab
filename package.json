@@ -1,0 +1,21 @@
+{
+  "name": "plush-pattern-lab",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Phase 0 geometry references and automated repository validation for Plush Pattern Lab.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.12 <25"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/repository.test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate.ts",
+    "check": "npm run typecheck && npm test && npm run validate"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "fast-xml-parser": "5.10.1",
+    "typescript": "7.0.2"
+  }
+}

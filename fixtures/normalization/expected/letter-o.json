@@ -1,0 +1,76 @@
+{
+  "id": "letter-o-v0-normalized-expected",
+  "units": "mm",
+  "contours": [
+    {
+      "id": "outer",
+      "role": "outer",
+      "start": [220, 150],
+      "segments": [
+        {
+          "type": "cubic",
+          "control1": [220, 232.84271246999998],
+          "control2": [170.751322478, 300],
+          "to": [110, 300]
+        },
+        {
+          "type": "cubic",
+          "control1": [49.248677522, 300],
+          "control2": [0, 232.84271246999998],
+          "to": [0, 150]
+        },
+        {
+          "type": "cubic",
+          "control1": [0, 67.15728753],
+          "control2": [49.248677522, 0],
+          "to": [110, 0]
+        },
+        {
+          "type": "cubic",
+          "control1": [170.751322478, 0],
+          "control2": [220, 67.15728753],
+          "to": [220, 150]
+        }
+      ],
+      "closed": true
+    },
+    {
+      "id": "inner",
+      "role": "hole",
+      "start": [160, 150],
+      "segments": [
+        {
+          "type": "cubic",
+          "control1": [160, 100.294372518],
+          "control2": [137.61423749, 60],
+          "to": [110, 60]
+        },
+        {
+          "type": "cubic",
+          "control1": [82.38576251, 60],
+          "control2": [60, 100.294372518],
+          "to": [60, 150]
+        },
+        {
+          "type": "cubic",
+          "control1": [60, 199.705627482],
+          "control2": [82.38576251, 240],
+          "to": [110, 240]
+        },
+        {
+          "type": "cubic",
+          "control1": [137.61423749, 240],
+          "control2": [160, 199.705627482],
+          "to": [160, 150]
+        }
+      ],
+      "closed": true
+    }
+  ],
+  "metadata": {
+    "referenceOnly": true,
+    "fixtureKind": "normalization-expected-output",
+    "canonicalWinding": "Cartesian y-up: outer contours counterclockwise (positive signed area), holes clockwise (negative signed area)",
+    "note": "Expected canonical result only; no normalization engine exists yet."
+  }
+}
