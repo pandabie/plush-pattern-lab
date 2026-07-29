@@ -25,11 +25,30 @@ npm run check
 `npm run check` runs the complete Phase 0 repository baseline: TypeScript checking, automated tests, fixture validation, winding assertions, and SVG reference checks.
 
 ## Start here
-1. Read `PROJECT_BRIEF.md`.
+1. Read `PROJECT_BRIEF.md`, then `VERSION_MANIFEST.md` for the phased plan and its exit criteria.
 2. Follow the [Phase 0 protocol](docs/PHASE_0_PROTOCOL.md).
 3. Print or redraw the I and O reference outlines.
 4. Sew one physical I and one physical O.
 5. Record results using `docs/PHYSICAL_TEST_LOG_TEMPLATE.md`.
+
+## Roadmap
+
+`VERSION_MANIFEST.md` sequences the project from this Phase 0 baseline through a full A–Z and
+0–9 charset, each phase with its own exit criteria:
+
+| Phase | Delivers | Letters |
+|---|---|---|
+| v0.0 (active) | physical domain discovery, manufacturing tolerance | I, O |
+| v0.1 | seam-line geometry core — normalization, flattening, compiler, SVG export | I, O |
+| v0.2 | first sewable output — seam allowance, notches, mirrored back panel, tiled PDF | + L |
+| v0.3 | representative-letter prototype with manufacturability diagnostics | + A, B, S |
+| v0.4 | font adapter, proving the architecture boundary holds | same six |
+| v1.0 | full charset with documented manufacturability limits | A–Z, 0–9 |
+
+The letter set is chosen by geometric feature coverage rather than alphabet order; see
+`docs/LETTER_CLASSES.md`. `docs/SPEC_V0_1.md` is the current technical specification for the
+next phase, including calibrated tolerance constants and golden fixture values. Rationale for
+each roadmap and architecture decision is recorded in `docs/DECISIONS.md`.
 
 ## Supported reference shapes
 
@@ -51,6 +70,9 @@ There is no native A4, US Letter, PDF, or tiled-page export. The reference SVGs 
 ## Folder map
 
 - `docs/` — physical experiment and design decisions
+- `docs/DECISIONS.md` — decision log with reasoning for each architecture and roadmap choice
+- `docs/LETTER_CLASSES.md` — geometric feature classes and the representative letter set
+- `docs/SPEC_V0_1.md` — technical specification for the next phase (geometry core)
 - `fixtures/templates/` — clean, hand-authored template geometry
 - `fixtures/normalization/input/` — deliberately dirty normalization acceptance-test inputs
 - `fixtures/normalization/expected/` — canonical expected outputs, not generated artifacts
